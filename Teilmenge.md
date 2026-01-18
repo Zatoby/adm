@@ -1,0 +1,1 @@
+Eine Menge $A$ heißt Teilmenge einer Menge $B$, im Zeichen $A \subseteq B$, wenn jedes Element $x$ aus $A$ auch in $B$ enthalten ist. Zwei Mengen $A, B$ sind **gleich**, also $A= B$, wenn sie dieselben Elemente enthalten.

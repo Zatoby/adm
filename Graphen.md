@@ -1,0 +1,3 @@
+…
+
+Die Anzahl der Knoten eines Graphen $G$ wird auch mit $\alpha_0(G) = |V(G)|$ und die Anzahl der Kanten mit $\alpha_1(G) = |E(G)|$ bezeichnet.

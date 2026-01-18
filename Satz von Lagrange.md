@@ -1,0 +1,1 @@
+Ist $(G, \circ)$ eine endliche [[Gruppen|Gruppe]], so ist die Ordnung $|U|$ einer [[Untergruppe]] $U \leq G$ stets Teiler der Gruppenordnung $|G|$, und es gilt $|G : U| = |G|/|U|$.

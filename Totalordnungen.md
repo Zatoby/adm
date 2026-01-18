@@ -1,0 +1,1 @@
+Eine [[Halbordnungen|Halbordnung]] $R$ auf eine [[Menge]] $A$ heißt **Totalordnung**, wenn für je zwei Elemente $a,b \in A$ entweder $aRb$ oder $bRa$ gilt, d.h. je zwei Elemente sind vergleichbar. 

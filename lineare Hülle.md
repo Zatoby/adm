@@ -1,0 +1,2 @@
+Die **lineare Hülle** $[M]$ einer nichtleeren [[Teilmenge]] $M$ von $V$ ist die Menge aller [[Vektoren]], die durch [[Linearkombination|Linearkombinationen]] von (endlich vielen) Vektoren aus $M$ gebildet werden können. Weiters setzt man $[\emptyset] = \{0\}.$
+ 

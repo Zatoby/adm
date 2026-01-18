@@ -1,0 +1,1 @@
+Eine **Relation** $R$ zwischen zwei [[Menge]] $A$ und $B$ ist eine [[Teilmenge]] des [[kartesisches Produkt|kartesischen Produkts]] $A \times B$. Ist $A = B$ so spricht man von einer **binären Relation** auf $A$. Anstelle von $(a,b) \in R$ schreibt man auch $aRb$, anstelle von $(a,b) \notin R$ auch $a \not{R} b$.

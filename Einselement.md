@@ -1,0 +1,1 @@
+Besitzt Ein [[Ring]] $R$ bezüglich $·$ ein [[neutrales Element]], so nennt man $R$ **Ring mit Einselement**, und ist $R$ bezüglich $·$ [[Kommutativgesetz|kommutativ]], so nennt man $R$ **kommutativen Ring**

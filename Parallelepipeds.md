@@ -1,0 +1,1 @@
+Die [[Determinante]] hat im Reelen eine interessante geometrische Interpretation. Das Volumen des von den Spalten von $A \in \mathbb{R}^{n \times n}$ aufgespannten **Prallelepipeds** ist der Betrag der Determinante von $A$: $Vol(P) = |\det{A}$.

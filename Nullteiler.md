@@ -1,0 +1,1 @@
+In einem [[Ring]] kann das Produkt zweier von 0 verschiedener Elemente dennoch 0 sein. Z.B. gilt in $\mathbb{Z}_6$ die Beziehung $\overline{2} \cdot \overline{3} = \overline{6} = \overline{0}$. Man nennt im Allgemeinen ein Element $a \neq 0$ eines Ringes $R$ **Nullteiler**, wenn es ein $b \ne 0$ aus $R$ gibt, sodass $a \cdot b = 0$ oder $b \cdot a = 0$ ist. 

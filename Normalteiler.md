@@ -1,0 +1,1 @@
+Eine [[Untergruppe]] N einer [[Gruppen|Gruppe]] G heißt **Normalteiler**, wenn die Links- und Rechts[[Nebenklassen]] übereinstimmen. Man schreibt dafür kurz $N \trianglelefteq G$.

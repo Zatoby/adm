@@ -1,0 +1,3 @@
+Eine (nichtleere) [[Teilmenge]] $U \subseteq G$ einer [[Gruppen|Gruppe]] $(G, \circ)$ heißt **Untergruppe** von $G$, wenn $(U, \circ)$ selbst eine Gruppe ist. Man schreibt dafür auch $(U, \circ) \leq (G, \circ)$ oder nur $U \leq G$.
+
+Man beachte, dass es immer zwei sogenannte **triviale Untergruppen** gibt: $\{e\} \leq G$ und $G \leq G$. Also die Gruppe, die nur aus dem neutralen Element besteht und die Gruppe selbst.

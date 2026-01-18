@@ -1,0 +1,1 @@
+![[Mengenoperationen.png]]

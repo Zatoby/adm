@@ -1,0 +1,1 @@
+Ein [[Wald]] der auch zusammenhängend ist, heißt **Baum**.

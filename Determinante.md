@@ -14,6 +14,13 @@ a_{21} & a_{22} & ... & a_{2n}\\
 a_{n1} & a_{n1} & ... & a_{nn}\\
 \end{vmatrix}.
 $$
+
+Geometrisch gesehen ist die Determinante der Faktor der Veränderung der/des, durch die [[Basisvektoren]] eingeschlossenen, Fläche (im zweidimensionalen) bzw. Volumens (im dreidimensionalen).
+
+Sorgt eine Abbildung geometrisch dafür, dass sich der Raum “flipt“ wird die Determinante negativ.
+
+---
+
 Zur Berechnung der Determinante, müssen also die Summe der „Vorwärts“- und der „Rückwärts“-Diagonalen voneinander abgezogen werden.
 
 ![[Determinante.png]]

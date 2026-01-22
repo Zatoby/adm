@@ -1,0 +1,19 @@
+- [ ] Grundlagen
+	- [ ] Zahlen
+	- [ ] Elementare Zahlentheorie
+	- [ ] Elementare Aussagenlogik
+	- [ ] Mengen
+	- [ ] Relationen und Funktionen
+- [ ] Diskrete Mathematik
+	- [ ] Kombinatorik
+	- [ ] Graphentheorie
+	- [ ] Alg. Strukturen
+- [ ] Lin. Alg.
+	- [ ] Vektoren
+	- [ ] Matrizen
+	- [ ] Lineare Abbildungen
+	- [ ] LGS
+	- [ ] Gruppen
+	- [ ] Determinanten
+	- [ ] Eigenwert-/Eigenvektoren
+	- [ ] Skalarprodukte

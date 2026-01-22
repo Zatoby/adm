@@ -1,0 +1,1 @@
+Teilt man eine $n$-elementige [[Menge]] ($n$ Objekte) in $k$ paarweise disjunkte [[Teilmenge|Teilmengen]] (**Schubfächer**) auf, wobei die Teilmengen auch leer sein können, muss im Fall $n>k$ wenigstens eine der Teilmengen mehr als ein Element enthalten.

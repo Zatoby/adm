@@ -1,0 +1,1 @@
+Sei $(G, \circ)$ eine endliche [[Gruppen|Gruppe]] und $U \leq G$ ([[Untergruppe]]). Die Anzahl der Links- bzw. Rechts[[Nebenklassen]] von $U$ und $G$ wird als **Index** $|G:U|$ von $G$ nach $U$ bezeichnet.

@@ -1,0 +1,1 @@
+Die Anzahl $|G|$ der Elemente einer [[Gruppen|Gruppe]] wird als **Ordnung** bezeichnet.

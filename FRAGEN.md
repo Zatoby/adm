@@ -1,4 +1,4 @@
 - Wie arbeite ich mathematisch mit [[Mengenoperationen]]. Wie funktioniert die Beweisführung dort? Darf ich da auch grafisch arbeiten?
 - Was ist eine symmetrische Gruppe (S5)
 - [[Bild]] und Kern spezifizieren
-- potenzen einer
+- potenzen einer permutation

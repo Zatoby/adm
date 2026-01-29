@@ -1,0 +1,1 @@
+Eine Folge von Kanten eines gerichteten 

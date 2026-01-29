@@ -29,3 +29,11 @@ $$$$
 4\lambda_1 + 2\lambda_2+2\lambda_3=0,
 $$
 
+Sind Spalten oder Zeilen einer [[Matrizen|Matrix]] $A$ linear abhängig, so gilt
+$$
+\det{A} = 0.
+$$
+Sind sie unabhängig gilt folglich
+$$
+\det{A} \ne 0.
+$$

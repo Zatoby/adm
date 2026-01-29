@@ -11,3 +11,5 @@ $$
 d(x) + d(y) \geq n
 $$
 gilt. Dann gibt es in $G$ eine geschlossene Hamilton’sche Linie.
+
+Also wenn die Summe der Knotengrade der beiden Knoten größer oder gleich der Anzahl der Knoten im Graph ist.

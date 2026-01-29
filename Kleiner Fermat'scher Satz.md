@@ -1,0 +1,1 @@
+Für jedes Element $a \in G$ einer endlichen [[Gruppen|Gruppe]] $(G, \circ)$ gilt $a^{|G|} = e$.

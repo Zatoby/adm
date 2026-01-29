@@ -9,6 +9,8 @@ $$
 
 heißen **Kern** und **Bild** von $f$. Die [[Dimension]] des Kerns und des Bilds sind der [[Defekt]] und der [[Rang]] von f.
 
+→ Das Bild sind alle Abbildungen ohne ker(f).
+
 Der Kern sind also alle $x$ die auf $0$ abgebildet werden.
 
 Der Raum $ker(f)$ bestimmt sich, mithilfe der [[Abbildungsmatrix]], durch

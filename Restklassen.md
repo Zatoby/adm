@@ -11,7 +11,7 @@ Man beachte, dass $\bar{a} = \bar{b}$ genau dann gilt, wenn $a \equiv b \bmod m$
 
 Für jede positive natürliche Zahl $m$ gibt es genau $m$ Restklassen.
 
-Wandle ich eine negative Zahl $a$ in die entsprechende Restklasse $r \mod{x}$ um, gilt
+Wandle ich eine negative Zahl $a$ in die entsprechende Restklasse $r \mod{x}$ um, giltenring
 $$
 r = a + x.
 $$

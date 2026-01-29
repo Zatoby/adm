@@ -1,0 +1,1 @@
+**Zusammenhangskomponente** sind [[Teilgraphen]] in denen jeder Knoten von jedem Knoten erreicht werden kann, ohne den Teilgraph zu verlassen.

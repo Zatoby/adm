@@ -1,0 +1,3 @@
+![[Kombinatorik.png]]
+
+siehe [[Permutation]]

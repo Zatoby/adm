@@ -1,0 +1,1 @@
+Eine Funktion $f: A → B$ heißt **injektiv** oder **Injektion**, wenn es zu jedem $b \in B$ höchstens ein $a \in A$ mit $b = f(a)$ gibt, d.h. $a_1 \ne a_2$ impliziert $f(a_1) \ne f(a_2)$.
